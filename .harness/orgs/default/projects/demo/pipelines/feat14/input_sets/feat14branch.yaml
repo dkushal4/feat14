@@ -1,0 +1,19 @@
+inputSet:
+  name: feat14branch
+  identifier: feat14branch
+  orgIdentifier: default
+  projectIdentifier: demo
+  pipeline:
+    identifier: feat14
+    stages:
+      - stage:
+          identifier: fdas
+          type: Custom
+          spec:
+            execution:
+              steps:
+                - step:
+                    identifier: Wait_1
+                    type: Wait
+                    spec:
+                      duration: 10s
